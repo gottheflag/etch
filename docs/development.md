@@ -47,11 +47,3 @@ raised on purpose.
   `return`, and parameter, argument, object and array lists one item per
   line once a line passes 80 columns. Tabs for indentation, spaces inside
   brackets (`list[ 0 ]`, `[ a, b ]`), double quotes.
-
-## Releasing
-
-1. Bump `version` in `package.json` and add a section to `CHANGELOG.md`.
-2. Publish a GitHub release tagged `v<version>` (for example `v0.1.0`).
-3. The **Publish** workflow checks that the tag matches `package.json`,
-   runs `pnpm check` and publishes to npm with provenance (pre-releases go
-   to the `next` tag). It needs an `NPM_TOKEN` repository secret.
